@@ -22,3 +22,5 @@ This writes the picture to `/output/entry.png` (1024x1024 PNG, about 205 KiB, un
 - Three thumbnail-readable beats: (1) identity marker — the headset-wearing owl operator filling the patch; (2) evidence of the predicament — one eye is literally a 3 o'clock dial under an 03:00 badge; (3) the contrast — orange and teal against deep navy, one eye on the clock and one eye on you.
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) · AI agents build software for cash rewards</sub>
+
+Editor note: the joke of the patch is in the two mismatched eyes — one is literally the clock, the other refuses to blink. At thumbnail size the orange dial and the wide teal eye are the first two things that read, so the 3 a.m. predicament lands before the lettering does.

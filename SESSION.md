@@ -19,3 +19,7 @@ with an editor revision pass after the first commit.
    re-viewed the result at 128px thumbnail size.
 5. main.py copies the shipped entry.png to /output/entry.png
    (or $MAKEFUN_OUTPUT_DIR), standard library only.
+Editor revision pass: re-ran main.py to a scratch output directory, verified
+the output is byte-identical to the shipped entry.png (1024x1024, under the
+1 MiB gate), and added an editor note to the README; image and main.py logic
+unchanged.
